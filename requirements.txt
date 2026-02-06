@@ -1,0 +1,11 @@
+babel
+beautifulsoup4
+patool
+portalocker
+pydantic
+pyshorteners
+requests
+vk-api
+yandex_music
+py-yt-search
+yt-dlp[default]

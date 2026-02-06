@@ -1,0 +1,17 @@
+[Unit]
+Description=TTMediaBot
+Requires=pulseaudio.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/TTMediaBot
+ExecStart=/opt/TTMediaBot/TTMediaBot.sh -c %h/TTMediaBot/config/config.json
+Restart=on-failure
+
+Environment=HOME=%h
+Environment=XDG_CACHE_HOME=%h/.cache
+Environment=XDG_CONFIG_HOME=%h/.config
+Environment=XDG_DATA_HOME=%h/.local/share
+
+[Install]
+WantedBy=default.target
